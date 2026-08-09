@@ -10,7 +10,7 @@
     }
   },
   "installer": {
-    "script": "Start-Process \"$dir\\BrowserPort.Setup.0.1.18.exe\" -ArgumentList '/S' -Wait"
+    "script": "Start-Process \"$dir\\BrowserPort.Setup.$version.exe\" -ArgumentList '/S' -Wait"
   },
   "uninstaller": {
     "script": "Start-Process \"$env:LOCALAPPDATA\\BrowserPort\\Uninstall BrowserPort.exe\" -ArgumentList '/S' -Wait"
