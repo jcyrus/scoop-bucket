@@ -1,12 +1,12 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A cross-platform browser picker utility",
   "homepage": "https://github.com/jcyrus/browserport",
   "license": "BSD-3-Clause",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jcyrus/browserport/releases/download/v0.2.0/BrowserPort.Setup.0.2.0.exe",
-      "hash": "8d25a8d1ea9e7f56d9cff3e80e0c6016a4fccd8e46e8977632d0b8e9dfd2f20f"
+      "url": "https://github.com/jcyrus/browserport/releases/download/v0.2.1/BrowserPort.Setup.0.2.1.exe",
+      "hash": "01e099434017d297a1685741ab79d2e54862f3d837ff8644b3262b61c68febfd"
     }
   },
   "installer": {
